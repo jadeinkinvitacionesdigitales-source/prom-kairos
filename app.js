@@ -24,7 +24,7 @@ sound.addEventListener('click', () => {
   else audio.pause();
 });
 function showSoundState() {
-  sound.textContent = audio.paused ? 'Activar música' : 'Pausar música';
+  sound.setAttribute('aria-pressed', String(!audio.paused));
 }
 audio.addEventListener('play', showSoundState);
 audio.addEventListener('pause', showSoundState);
